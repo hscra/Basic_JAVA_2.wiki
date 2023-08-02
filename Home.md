@@ -5,4 +5,6 @@
 
 1. Click project and tab Git
 2. Team -> share project and check your folder to create repository 
-3. 
+3. Team -> add index
+4. Team -> commit
+5. and push to origin with Github URL
