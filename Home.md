@@ -1,4 +1,8 @@
 # JAVA Study 
-## Javajigi 
+## Javajigi online lecture
 
-** list 1
+** Upload github from eclipse
+
+1. Click project and tab Git
+2. Team -> share project and check your folder to create repository 
+3. 
